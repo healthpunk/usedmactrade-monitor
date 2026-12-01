@@ -1,8 +1,8 @@
 {
-  "heartbeat": "2026-11",
+  "heartbeat": "2026-12",
   "initialized_at": "2026-09-07T15:44:52+00:00",
   "last_alert_at": null,
-  "last_checked": "2026-11-29T00:31:47+00:00",
+  "last_checked": "2026-12-01T05:09:45+00:00",
   "listings": {
     "861950816": {
       "battery_cycles": 30,
@@ -294,7 +294,7 @@
       "first_seen": "2026-11-25T20:00:07+00:00",
       "id": "879712591",
       "image_url": "https://d2j6dbq0eux0bg.cloudfront.net/images/7384277/products/879712591/6451561593.jpg",
-      "last_seen": "2026-11-29T00:31:47+00:00",
+      "last_seen": "2026-12-01T05:09:45+00:00",
       "match_reasons": [],
       "model": "MacBook Pro",
       "notified_at": null,
@@ -307,6 +307,29 @@
       "title": "ТОПОВА ІДЕАЛЬНА 14-ка 03/2026 року! 48GB RAM! 1TB SSD! BLACK MACBOOK PRO 14 M4 PRO / 48GB RAM / 2 цикли 100% / APPLE CARE 04/2027 гарантії!",
       "url": "https://usedmactrade.com/%D0%A2%D0%9E%D0%9F%D0%9E%D0%92%D0%90-%D0%86%D0%94%D0%95%D0%90%D0%9B%D0%AC%D0%9D%D0%90-14-%D0%BA%D0%B0-03-2026-%D1%80%D0%BE%D0%BA%D1%83-48GB-RAM-1TB-SSD-BLACK-MACBOOK-PRO-14-M4-PRO-48GB-RAM-2-%D1%86%D0%B8%D0%BA%D0%BB%D0%B8-100-APPLE-CARE-04-2027-%D0%B3%D0%B0%D1%80%D0%B0%D0%BD%D1%82%D1%96%D1%97-p879712591",
       "warranty": "AppleCare until 04/2027"
+    },
+    "880335683": {
+      "battery_cycles": null,
+      "battery_health_pct": null,
+      "chip": "M5 Pro",
+      "condition": "ideal",
+      "currency": "USD",
+      "first_seen": "2026-12-01T05:09:45+00:00",
+      "id": "880335683",
+      "image_url": "https://d2j6dbq0eux0bg.cloudfront.net/images/7384277/products/880335683/6473457482.jpg",
+      "last_seen": "2026-12-01T05:09:45+00:00",
+      "match_reasons": [],
+      "model": "MacBook Pro",
+      "notified_at": null,
+      "preferred": false,
+      "price": 5200.0,
+      "ram_gb": 64,
+      "screen_inches": 14,
+      "ssd_gb": 1000,
+      "status": "pending",
+      "title": "НОВИЙ ЗАПАКОВАНИЙ СУПЕР ТОПОВИЙ 14-inch MacBook Pro with PROLED XDR Display!!! NANO SCREEN!!! in Space Black 18 CORE! 64 GB RAM!!! SSD 1TB",
+      "url": "https://usedmactrade.com/%D0%9D%D0%9E%D0%92%D0%98%D0%99-%D0%97%D0%90%D0%9F%D0%90%D0%9A%D0%9E%D0%92%D0%90%D0%9D%D0%98%D0%99-%D0%A1%D0%A3%D0%9F%D0%95%D0%A0-%D0%A2%D0%9E%D0%9F%D0%9E%D0%92%D0%98%D0%99-14-inch-MacBook-Pro-with-PROLED-XDR-Display-NANO-SCREEN-in-Space-Black-18-CORE-64-GB-RAM-SSD-1TB-p880335683",
+      "warranty": null
     }
   },
   "version": 1
