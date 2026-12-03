@@ -2,7 +2,7 @@
   "heartbeat": "2026-12",
   "initialized_at": "2026-09-07T15:44:52+00:00",
   "last_alert_at": null,
-  "last_checked": "2026-12-01T05:09:45+00:00",
+  "last_checked": "2026-12-03T19:55:10+00:00",
   "listings": {
     "861950816": {
       "battery_cycles": 30,
@@ -294,7 +294,7 @@
       "first_seen": "2026-11-25T20:00:07+00:00",
       "id": "879712591",
       "image_url": "https://d2j6dbq0eux0bg.cloudfront.net/images/7384277/products/879712591/6451561593.jpg",
-      "last_seen": "2026-12-01T05:09:45+00:00",
+      "last_seen": "2026-12-03T19:55:10+00:00",
       "match_reasons": [],
       "model": "MacBook Pro",
       "notified_at": null,
@@ -317,7 +317,7 @@
       "first_seen": "2026-12-01T05:09:45+00:00",
       "id": "880335683",
       "image_url": "https://d2j6dbq0eux0bg.cloudfront.net/images/7384277/products/880335683/6473457482.jpg",
-      "last_seen": "2026-12-01T05:09:45+00:00",
+      "last_seen": "2026-12-03T19:55:10+00:00",
       "match_reasons": [],
       "model": "MacBook Pro",
       "notified_at": null,
@@ -329,6 +329,30 @@
       "status": "pending",
       "title": "НОВИЙ ЗАПАКОВАНИЙ СУПЕР ТОПОВИЙ 14-inch MacBook Pro with PROLED XDR Display!!! NANO SCREEN!!! in Space Black 18 CORE! 64 GB RAM!!! SSD 1TB",
       "url": "https://usedmactrade.com/%D0%9D%D0%9E%D0%92%D0%98%D0%99-%D0%97%D0%90%D0%9F%D0%90%D0%9A%D0%9E%D0%92%D0%90%D0%9D%D0%98%D0%99-%D0%A1%D0%A3%D0%9F%D0%95%D0%A0-%D0%A2%D0%9E%D0%9F%D0%9E%D0%92%D0%98%D0%99-14-inch-MacBook-Pro-with-PROLED-XDR-Display-NANO-SCREEN-in-Space-Black-18-CORE-64-GB-RAM-SSD-1TB-p880335683",
+      "warranty": null
+    },
+    "880912433": {
+      "battery_cycles": 290,
+      "battery_health_pct": 90,
+      "chip": "M4 Pro",
+      "condition": null,
+      "currency": "USD",
+      "first_seen": "2026-12-03T19:55:10+00:00",
+      "id": "880912433",
+      "image_url": "https://d2j6dbq0eux0bg.cloudfront.net/images/7384277/products/880912433/6484604136.jpg",
+      "last_seen": "2026-12-03T19:55:10+00:00",
+      "match_reasons": [
+        "ram_gb=24 fails ram >= 32"
+      ],
+      "model": "MacBook Pro",
+      "notified_at": null,
+      "price": 1700.0,
+      "ram_gb": 24,
+      "screen_inches": 14,
+      "ssd_gb": 512,
+      "status": "no_match",
+      "title": "MACBOOK PRO 14 M4 PRO 12CORE VIDEO 16 CORE / BLACK / 24GB RAM / SSD 512B + чохол",
+      "url": "https://usedmactrade.com/MACBOOK-PRO-14-M4-PRO-12CORE-VIDEO-16-CORE-BLACK-24GB-RAM-SSD-512B-%D1%87%D0%BE%D1%85%D0%BE%D0%BB-p880912433",
       "warranty": null
     }
   },
